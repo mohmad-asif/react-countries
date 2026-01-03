@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "Surat, Gujrat"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call us",
+    "details": "8470840018"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "contact@aasif.com"
+  }
+]
